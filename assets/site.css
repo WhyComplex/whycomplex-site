@@ -472,3 +472,25 @@ h3 { margin-bottom: 12px; font-size: clamp(1.3rem, 2.4vw, 1.7rem); font-weight: 
 .product-name-lockup { margin-bottom: 12px; }
 .product-name-lockup img, .product-detail-title img { width: 52px; height: 52px; flex: 0 0 52px; padding: 6px; border-radius: 50%; background: var(--cloud); object-fit: contain; }
 .product-name-lockup h3, .product-detail-title h2 { margin: 0; }
+
+/* WhyPocket public Android release */
+.wp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.wp-download { background: var(--mint); border-color: var(--mint); color: var(--forest); text-align: center; }
+.wp-download:hover { background: var(--white); border-color: var(--white); }
+.wp-install { display: grid; justify-items: start; gap: 12px; margin-top: 10px; }
+.wp-install .text-link, .wp-actions .text-link { color: var(--mint); font-size: .92rem; }
+.wp-actions + small, .wp-install small, .wp-install figcaption { color: var(--cloud); font-size: .86rem; }
+.wp-actions + small { margin-top: 12px; }
+.wp-install figure { margin: 10px 0 0; text-align: center; }
+.wp-install img { width: min(220px, 100%); height: auto; border-radius: 12px; }
+.wp-install figcaption { margin-top: 6px; }
+#whypocket { scroll-margin-top: 20px; }
+@media (min-width: 641px) and (max-width: 860px) {
+  #whypocket { grid-template-columns: minmax(225px, .7fr) minmax(0, 1fr); gap: 24px; padding: 26px; }
+}
+@media (max-width: 640px) {
+  .wp-install, .wp-install .button, .wp-actions, .wp-actions .button { width: 100%; }
+  .wp-install figure { justify-self: center; }
+  #whypocket .product-detail-title { gap: 10px; }
+  #whypocket .product-detail-title img { width: 42px; height: 42px; flex-basis: 42px; }
+}
